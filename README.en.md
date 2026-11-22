@@ -289,7 +289,7 @@ Things Focus members built themselves or recommend from their own experience. We
 
 | Certification | Format | Price | Who for |
 |---|---|---|---|
-| [Claude Certified Architect: Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations) (Anthropic) | 60 questions, 120 min, proctored, pass 720/1000 | to be confirmed | people who work in Claude Code daily: agents, MCP, context |
+| [Claude Certified Architect: Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations) (Anthropic) | 60 questions, 120 min, proctored, pass 720/1000 | ~$125, check before paying | people who work in Claude Code daily: agents, MCP, context |
 | [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | 100 min, valid 3 years | $99, **free for students** via the GitHub Student Developer Pack | anyone who shows code to an employer |
 | [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | 65 questions, 90 min, valid 3 years | $100 | entry level cloud + AI, reads well on a CV |
 | [Google AI Essentials](https://grow.google/ai-essentials/) (Coursera) | ~4 hours | Coursera subscription | beginners without a technical background; carries little weight on a developer's CV |
@@ -298,4 +298,4 @@ Things Focus members built themselves or recommend from their own experience. We
 | [Deep Learning Specialization](https://www.deeplearning.ai/courses/deep-learning-specialization/) (DeepLearning.AI) | 5 courses, ~127 hours | Coursera subscription | people heading into ML engineering; needs math |
 | Azure AI App and Agent Developer Associate (AI-103), Microsoft | replaced AI-102, which was retired 30.06.2026 | see Microsoft Learn | only if you work in the Microsoft / Azure stack |
 
-Data as of 29.09.2026. Check the price on the official page before booking an exam; it depends on your country.
+Data as of 30.10.2026. Check the price on the official page before booking an exam; it depends on your country.
