@@ -255,7 +255,7 @@ Things Focus members built themselves or recommend from their own experience. We
 - **Who for:** people job hunting in Poland and drowning in 10 boards, and anyone who wants to see "rules in code, judgment in the model" in practice.
 - **Skip it if:** you want ready-made auto-apply. The repo has no board adapters (most Polish boards forbid automated
   collection in their terms), you plug in your own source.
-- **Checked:** my working bot since 10.2026, the core of the private version, 151 tests, a demo on made-up jobs, MIT.
+- **Checked:** my working bot since 10.2026, the core of the private version, 154 tests, a demo on made-up jobs, MIT.
 
 ### todoist-plan
 [ihorkhamuliak/todoist-plan](https://github.com/ihorkhamuliak/todoist-plan)
