@@ -276,7 +276,7 @@
 - **Перевірено:** мій робочий сетап у знеособленій копії, MIT.
 
 ### second-brain-template
-[ihorkhamuliak/second-brain-template](https://github.com/ihorkhamuliak/second-brain-template)
+[ihorkhamuliak/claude-context-kit/vault-template](https://github.com/ihorkhamuliak/claude-context-kit/tree/main/vault-template)
 - **Що:** шаблон Obsidian-vault для Claude Code українською: структура PARA, файли стану, які оновлюються самі, і два ритуали `/brainstorm` та `/revision`.
 - **Кому:** хто хоче, щоб Claude пам'ятав проєкти між сесіями, а не починав щоразу з нуля.
 - **Коли НЕ треба:** якщо в тебе вже є своя система нотаток, і вона працює.

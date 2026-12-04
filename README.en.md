@@ -272,7 +272,7 @@ Things Focus members built themselves or recommend from their own experience. We
 - **Checked:** my own working setup, anonymized copy, MIT.
 
 ### second-brain-template
-[ihorkhamuliak/second-brain-template](https://github.com/ihorkhamuliak/second-brain-template)
+[ihorkhamuliak/claude-context-kit/vault-template](https://github.com/ihorkhamuliak/claude-context-kit/tree/main/vault-template)
 - **What:** an Obsidian vault template for Claude Code (in Ukrainian): PARA structure, state files that update themselves, and two rituals, `/brainstorm` and `/revision`.
 - **Who for:** people who want Claude to remember projects between sessions instead of starting from zero each time.
 - **Skip it if:** you already have a notes system that works.
