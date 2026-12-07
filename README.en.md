@@ -24,6 +24,8 @@ has tried or checked. Every entry has four lines: what it is, who it's for, when
 | checking your app before launch | [🔒 Security](#-security) |
 | free data for a prototype | [🔌 APIs](#-apis) |
 | skills for Claude Code | [🤖 Claude Code](#-claude-code) |
+| where to find design references for a site | [🎨 Design references](#-design-references) |
+| a council of models, Opus or Fable, picking a model | [🎥 Videos](#-videos-recommended-by-fomoles): "More Theo" |
 | videos on skills and AGENTS.md | [🎥 Videos](#-videos-recommended-by-fomoles) |
 | what's worth installing, what isn't, and why | [🧪 What we installed and rejected](#-what-we-installed-and-what-we-rejected) |
 | 47 tools from reels: skills, connectors, scrapers, platforms, learning | [Review of 47 tools](guides/en/tools-review.md) |
@@ -119,6 +121,25 @@ The last column shows what to take if you have a Telegram bot or n8n without log
 | 19 | HTTPS only | ✅ |
 | 20 | Scan dependencies | ✅ |
 
+### "20 points" prompt for Claude Code
+From a reel by marivlms. Same as the checklist above, as one prompt for the agent:
+
+```
+I don't want my app to get hacked. Go through the whole project and: set up proper authentication; move API keys out of
+the code; lock down the database; enable HTTPS; store passwords only as hashes; validate forms on the server; protect
+against XSS; lock down the admin panel; use parameterized queries; check environment variables; add rate limits; set up
+CORS; add security headers; protect session cookies; add CSRF protection; restrict uploaded file types and sizes;
+check prices and payments on the server; turn off debug mode in production; update vulnerable dependencies; check git
+history for leaked keys and rotate them. At the end, test the protection and send me a report: what you found and what
+you fixed.
+```
+
+We ran these points against our own site (read-only). Two lessons:
+- Some points live **on the server, not in the code**: headers, rate limits, CORS, HTTPS. Check the live response
+  (`curl -I https://your-site`), not just the files.
+- Check the "what I fixed" report yourself: for a point with no database or login, the agent easily marks ✅ when
+  there was nothing to check.
+
 ---
 
 ## 🔌 APIs
@@ -153,6 +174,22 @@ The last column shows what to take if you have a Telegram bot or n8n without log
 - **Don't install it all:** it's a whole process, "plan → spec → tickets → code → review". If you have your own process, it will get in the way. The skill texts are also full of em dashes, and the model picks them up.
 - **Checked:** ⭐272k, MIT. We took one idea: a project glossary.
 
+### Claude plugin marketplace
+[claude.com/blog/claude-marketplace](https://claude.com/blog/claude-marketplace). In the app: Customize → Plugins.
+- The news said "10,000 plugins"; the official changelog says **2,000+**.
+- A plugin = skills + connectors + hooks. Install it like a skill: first read what it does and where it connects.
+
+### `/rc`: drive a session from your phone
+[Remote Control](https://code.claude.com/docs/en/remote-control): `/rc` in a local Claude Code session, then continue
+from your phone or a browser. Pro, Max, Team, Enterprise plans.
+- The transcript goes through Anthropic's servers. Turn it on together with "Require trusted devices".
+- Don't need it at all: `disableRemoteControl` in settings.
+
+### Two ideas from a guide to agent wrappers (Pi, OpenCode, Hermes, OpenClaw)
+- After a task with **more than 10 tool calls**, a separate reviewer agent asks: "should this become a skill?"
+- Large command output goes **to a file**; only the tail and the path go into context. Claude Code does this itself for
+  output over the limit; in your own scripts, do it by hand.
+
 ---
 
 ## 🎥 Videos (recommended by Fomoles)
@@ -172,6 +209,43 @@ Both by Theo (t3.gg). The main point of both: **don't copy someone's setup, copy
 - Give the agent a stopping point ("don't commit until I say so").
 - `AGENTS.md` is not a README: it's about how to change the code, plus a **glossary** and what must never break in the project.
 
+### More Theo: December 2026 (Ihor's notes, 10 videos)
+- **A bold request works only with a measurement.** "Make it twice as fast" is fine if the agent can measure itself.
+  Start with how you'll measure it. ([Your prompts should feel delusional](https://youtu.be/DkNUoPbqdQ4))
+- **A council of models.** Several reviewers score 1-10, and the work isn't done until all reach the bar. His quality
+  went from 7.4 to 8.9. Cap the rounds, or the council inflates the change many times over. ([Stop Searching For the Perfect Model](https://youtu.be/TWoS5Nmyoc8))
+- **Opus or Fable.** Opus by default, effort high. Fable for what a test can't prove: design, ideas, "is it good
+  enough yet". A useful prompt add-on: "If you think this is a good idea, do it. Otherwise propose something else". ([I think I figured it out](https://youtu.be/XtykeVoSmP8))
+- **Open-model benchmarks are overfit.** On a slightly changed task set some drop 10-30 points. Pick a model with your
+  own A/B on your own data. Cheap "token resellers" often run on stolen keys. ([If you like Open Models, I'm sorry](https://youtu.be/B2rFx4Fy1us))
+- **Price per token ≠ price per task.** Count cache hits, number of steps and latency, not the price list.
+- **"Coding is dead".** Less code gets written by hand; the value is in understanding the system, checking and deciding. ([video](https://youtu.be/TDoXk7o3rxs))
+
+---
+
+## 🎨 Design references
+
+Galleries of ready-made site blocks. Give the agent a reference screenshot instead of "make it nice".
+
+| Site | What's there |
+|---|---|
+| [navbar.gallery](https://navbar.gallery) | menus and headers |
+| [footer.design](https://footer.design) | footers |
+| [cta.gallery](https://cta.gallery) | call-to-action blocks |
+| [404s.design](https://404s.design) | 404 pages |
+| [bentogrids.com](https://bentogrids.com) | bento grids |
+| [unsection.com](https://unsection.com) | landing page sections |
+| [motionsites.ai](https://motionsites.ai) | sites with motion |
+| [60fps.design](https://www.60fps.design) | animations in iOS apps |
+
+Three rules we took for ourselves (from posts about "signs a site was made by AI"):
+- Remove everything that carries no information: emoji icons in cards, decorative pop-ups, animation for its own sake.
+- `<title>` as "what you do | name", not the name first.
+- `canonical` on every indexed page. Not on a `noindex` page.
+
+Borrowing from someone's site = take 1-2 moves, not a clone. From [eugenetkv.com](https://eugenetkv.com) we took a form
+written as a sentence ("Hi, my name is [name]…") and a live city clock in the footer.
+
 ---
 
 ## 🧪 What we installed and what we rejected
@@ -190,6 +264,10 @@ Short, with the reason. Rejected doesn't mean bad: your work may look different.
 | [crowdsec](https://github.com/crowdsecurity/crowdsec) | ❌ for now | built for hundreds of different IPs; on a single VPS, close the ports first |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) (Cloudflare) | ✅ | auditing your own code, a separate agent verifies each finding. Copied at a pinned commit, heavy on tokens. The other 46 items: [review](guides/en/tools-review.md) |
 | [gsap-skills](https://github.com/greensock/gsap-skills) | ❌ | our Next.js site already has framer-motion, it would duplicate it |
+| [llm-council](https://github.com/karpathy/llm-council) (Karpathy) | ❌ we took the idea | runs through OpenRouter (paid API, key in a file), no license, the author himself says "99% vibe coded". We built the idea as our own command on Claude Code subagents: several roles, an anonymous critic who demands a source for every number, a judge, 2 rounds max |
+| [gpu-unlock](https://github.com/zagitta/gpu-unlock) | ❌ | a Linux kernel module. Laptops lose the gain, doesn't work on Windows |
+| [deslop-please](https://github.com/deterministic-machines/deslop-please) | ⏸ | Rust CLI, MIT, only reports AI style in text, changes nothing. Installs via `curl \| sh` or cargo: read `install.sh` first |
+| [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) | ⏸ under review | a skill for family-tree research in archives (needs a FamilySearch account). MIT, Python with no dependencies. Install with `git clone`, read `SKILL.md` first |
 
 ---
 
