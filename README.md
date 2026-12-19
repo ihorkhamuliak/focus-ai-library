@@ -370,7 +370,7 @@
 | Сертифікат | Формат | Ціна | Кому |
 |---|---|---|---|
 | [Claude Certified Architect: Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations) (Anthropic) | 60 питань, 120 хв, з наглядачем, прохідний 720/1000 | ~$125, звір перед оплатою | хто щодня працює в Claude Code: агенти, MCP, контекст |
-| [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | 100 хв, діє 3 роки | $99, **студентам безкоштовно** через GitHub Student Developer Pack | усім, хто показує код роботодавцю |
+| [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | 100 хв, діє 3 роки | $99. Ваучер для студентів через GitHub Student Developer Pack 18.12.2026 у нас не знайшовся: перевір плитку в Pack до оплати | усім, хто показує код роботодавцю |
 | [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | 65 питань, 90 хв, діє 3 роки | $100 | вхідний рівень хмари + AI, добре читається в CV |
 | [Google AI Essentials](https://grow.google/ai-essentials/) (Coursera) | ~4 години | підписка Coursera | новачкам без технічної бази; для айтішника в CV важить мало |
 | [HubSpot Digital Marketing](https://academy.hubspot.com/) | ~3-5 годин | безкоштовно | фрілансерам: як знаходити клієнтів онлайн, не про AI |

@@ -368,7 +368,7 @@ Things Focus members built themselves or recommend from their own experience. We
 | Certification | Format | Price | Who for |
 |---|---|---|---|
 | [Claude Certified Architect: Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations) (Anthropic) | 60 questions, 120 min, proctored, pass 720/1000 | ~$125, check before paying | people who work in Claude Code daily: agents, MCP, context |
-| [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | 100 min, valid 3 years | $99, **free for students** via the GitHub Student Developer Pack | anyone who shows code to an employer |
+| [GitHub Foundations](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/) | 100 min, valid 3 years | $99. A free student voucher via the GitHub Student Developer Pack was not offered to us on 18.12.2026: check for the tile in your Pack before paying | anyone who shows code to an employer |
 | [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | 65 questions, 90 min, valid 3 years | $100 | entry level cloud + AI, reads well on a CV |
 | [Google AI Essentials](https://grow.google/ai-essentials/) (Coursera) | ~4 hours | Coursera subscription | beginners without a technical background; carries little weight on a developer's CV |
 | [HubSpot Digital Marketing](https://academy.hubspot.com/) | ~3-5 hours | free | freelancers: finding clients online, not about AI |
