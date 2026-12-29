@@ -330,6 +330,7 @@ Things Focus members built themselves or recommend from their own experience. We
 - [n8n 2.x: what runs is not what the editor shows](guides/en/n8n-drift.md): why a database edit may not take effect, a 1-minute SQL check and a daily script with a canary.
 - 🆕 [14 checks for a bot or a form before launch](guides/en/bot-form-checks.md): the list, a prompt, and why a check on messages doesn't protect buttons.
 - 🆕 [A few lines instead of plugins](guides/en/lines-not-plugins.md): what we took from 4 posts and 19 reels without installing anything; ready-made lines for your own skill.
+- 🆕 [8 more tools we didn't install](guides/en/tools-review.md#added-29122026-4-posts-and-19-reels): who may need them and what to watch for.
 
 ### ai-job-matcher
 [ihorkhamuliak/ai-job-matcher](https://github.com/ihorkhamuliak/ai-job-matcher)

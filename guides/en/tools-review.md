@@ -86,7 +86,11 @@ All of this came from reels, videos and chats in a single day. We went through e
 
 ## Added 29.12.2026: 4 posts and 19 reels
 
-We installed nothing new and took the thoughts: [A few lines instead of plugins](lines-not-plugins.md). READMEs and licenses were checked on 29.12; this is a review, not an audit.
+READMEs and licenses were checked on 29.12; this is a review, not an audit.
+
+### What we took for ourselves
+
+We installed no plugins: from each we took a thought or a single script and added it to our own files. Ready-made lines are here: [A few lines instead of plugins](lines-not-plugins.md).
 
 | What | Verdict | For whom and when | Caveats |
 |---|---|---|---|
@@ -94,6 +98,11 @@ We installed nothing new and took the thoughts: [A few lines instead of plugins]
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | ✅ ideas | writing specs and documents with an agent: a reviewer without the chat's context | Apache-2.0. We took two thoughts, didn't install the skills |
 | [session-report](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report) | ✅ one script | where the tokens go: every prompt, skill, subagent | Apache-2.0, an official Anthropic plugin. Runs locally |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | ❌ plugin, ✅ idea | if your agent writes too much code | MIT. Permanent hooks. If your instructions already say "minimum code", it adds little |
+
+### The rest: we didn't install these, but someone may need them
+
+| What | Verdict | For whom and when | Caveats |
+|---|---|---|---|
 | [wifi-optimizer](https://github.com/iAmCorey/wifi-optimizer) | 📌 | weak Wi-Fi: measure first, change the router only with permission | MIT. The measuring script is for macOS and Linux; on Windows the agent measures by itself. Don't paste router passwords into the chat |
 | [unslop](https://github.com/heydamir/unslop) | ❌ for us | removing the "AI look" from an interface | CC-BY-4.0. Duplicates taste-skill and impeccable, which we already have |
 | [Sellbird](https://github.com/ethanplusai/sellbird) | ❌ for us, an idea | a cold-email agent. One thought is worth taking: one verified fact about the company and one question | AGPL. In Poland, marketing email needs consent, for companies too. Check the law in your country |
