@@ -37,6 +37,7 @@ has tried or checked. Every entry has four lines: what it is, who it's for, when
 | voice instead of typing, an interview trainer in a foreign language | [🧰 From us](#-from-us-ihor): "Voice → text" guide |
 | a job-search assistant for Poland | [🧰 From us](#-from-us-ihor): ai-job-matcher |
 | n8n runs something other than the editor shows | [🧰 From us](#-from-us-ihor): "n8n 2.x: what runs" |
+| OpenCode plugins: model roles, context, memory | [👥 From members](#-from-members) |
 | Obsidian plugins for notes | [👥 From members](#-from-members) |
 | a certification for your CV | [🎓 Certifications](#-certifications) |
 
@@ -315,6 +316,13 @@ Things Focus members built themselves or recommend from their own experience. We
 - **For whom:** people who keep many articles in their vault and add their own thoughts (Inline Annotations); people with a big vault where ideas get lost (Patina).
 - **When not to install:** Patina is very young (since July 2026, 0 stars), try it on a copy of your vault first.
 - **Checked:** both are in the official Obsidian plugin catalog, MIT, recent releases (Inline Annotations 1.0.2 on 2026-09-03, 8 stars; Patina 1.0.2 on 2026-07-25). The catalog marks both "not manually reviewed by Obsidian staff". We haven't installed them: our notes don't use Obsidian.
+
+### Three OpenCode plugins: roles, context, memory (Maxim)
+[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) · [opencode-dynamic-context-pruning](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) · [opencode-memfs](https://github.com/nguquen/opencode-memfs)
+- **What:** `oh-my-opencode-slim` splits the roles: the main model plans, cheaper ones search and write. `dynamic-context-pruning` watches the context: it compresses closed parts of the conversation and removes repeated calls. `memfs` splits memory into hot (always in the prompt) and cold (read on demand), all in git.
+- **For whom:** people who work in [OpenCode](https://github.com/anomalyco/opencode) and pay for tokens. The ideas also suit anyone writing their own agent on a server.
+- **When not to install:** they don't work in Claude Code. Don't install all three at once: add one at a time and compare the spend. Compressing context resets the prompt cache, so long sessions can end up costing more, the author says so too. `memfs` commits memory to git on its own, so never write keys or passwords there.
+- **Checked (2026-12-29):** we read the READMEs and parts of the code, we didn't run them because we work in Claude Code. The savings are Maxim's experience, we haven't measured them. `slim`: ⭐10.7k, MIT, needs OpenCode 2.6+. `dynamic-context-pruning`: ⭐4.6k, AGPL-3.0, updates itself (`autoUpdate` switch), the author says new work now goes into Sleev, a separate product with paid plans. `memfs`: ⭐9, MIT, no updates since 2026-04-20, we found no OpenCode 2 support in the repo.
 
 ---
 
