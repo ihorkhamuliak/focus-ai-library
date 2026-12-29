@@ -84,6 +84,27 @@
 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 📖 | карта навичок під роль |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 📖 | безкоштовні книжки, є розділ українською |
 
+## Додано 29.12.2026: 4 пости і 19 рілсів
+
+Поставили нуль нового, взяли думки: [Кілька рядків замість плагінів](lines-not-plugins.md). README і ліцензії дивились 29.12, це огляд, а не аудит.
+
+| Що | Вердикт | Кому і коли | Застереження |
+|---|---|---|---|
+| [MengTo/Skills](https://github.com/MengTo/Skills) | ✅ ідеї | велика збірка скілів: дизайн, 3D, ігри, відео, трохи про процес роботи | MIT. Бери один скіл під задачу. Процесні (`iterate-until-verified`, `audit-verify-explain-grade-5`, `score-to-target`) варто прочитати навіть без установки |
+| [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | ✅ ідеї | хто пише ТЗ і документи з агентом: рецензент без контексту розмови | Apache-2.0. Ми взяли дві думки, самі скіли не ставили |
+| [session-report](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report) | ✅ один скрипт | на що йдуть токени: кожне прохання, скіл, субагент | Apache-2.0, офіційний плагін Anthropic. Працює локально |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | ❌ плагін, ✅ ідея | хто отримує від агента забагато коду | MIT. Постійні хуки. Якщо у твоїх інструкціях уже є «мінімум коду», додасть мало |
+| [wifi-optimizer](https://github.com/iAmCorey/wifi-optimizer) | 📌 | слабкий Wi-Fi: спершу заміри, зміни роутера лише з дозволу | MIT. Скрипт замірів для macOS і Linux, на Windows агент міряє сам. Паролі роутера в чат не кидай |
+| [unslop](https://github.com/heydamir/unslop) | ❌ для нас | прибрати «AI-вигляд» інтерфейсу | CC-BY-4.0. Дублює taste-skill та impeccable, які вже стоять |
+| [Sellbird](https://github.com/ethanplusai/sellbird) | ❌ для нас, ідея | агент холодних листів. Варта думка: один перевірений факт про фірму і одне питання | AGPL. У Польщі реклама поштою потребує згоди, також для фірм. Перевір закон своєї країни |
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | ❌ для нас | читати Reddit, X, Instagram агентом | MIT. Для сайтів із входом копіює сесію цього сайту з твого Chrome у свій окремий браузер (за README, лишається на компʼютері). Автори самі радять другий акаунт: платформа може обмежити основний |
+| [Gemini DemoLab](https://github.com/google-gemini/demolab) | ❌ для нас | скіли, якими роблять демо Gemini | Apache-2.0. Дублює наше, частині потрібен ключ Gemini |
+| [UnhobbleX](https://github.com/villevu/UnhobbleX) | 📌 вузьке | старі ігри з PhysX (Metro 2033, Mafia II, Borderlands 2) на нових ПК | MIT. На нові ігри не впливає |
+| [Kaggle](https://www.kaggle.com/docs/efficient-gpu-usage) | 📌 | безкоштовні GPU для навчання і ML-задач | для рендеру відео не годиться: [правила](https://www.kaggle.com/aup) забороняють те, що не стосується ML і data science |
+| Dripwriter | ❌ | друкує готовий текст AI в Google Docs потроху, щоб історія правок виглядала людською | це обман того, хто читає. Не радимо |
+
+**Навчання:** [learn-anything](https://learn-anything.xyz) (карти тем), [quickref.me](https://quickref.me) (шпаргалки), [візуалізації алгоритмів USFCA](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) (видно, як працює індекс у базі).
+
 ## Дві ідеї без репо
 
 **Opus планує, Sonnet пише, Haiku шукає.** Вбудований `opusplan` вмикає Opus лише в режимі плану, решта роботи йде на Sonnet. Спершу подивись `/usage`: якщо в ліміти не впираєшся, якість важливіша. Дешевшу модель варто ставити точково: у скілі чи субагенті є поле `model`, а `context: fork` запускає скіл в окремому потоці.

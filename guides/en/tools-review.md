@@ -84,6 +84,27 @@ All of this came from reels, videos and chats in a single day. We went through e
 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 📖 | a skills map for a role |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 📖 | free books in many languages |
 
+## Added 29.12.2026: 4 posts and 19 reels
+
+We installed nothing new and took the thoughts: [A few lines instead of plugins](lines-not-plugins.md). READMEs and licenses were checked on 29.12; this is a review, not an audit.
+
+| What | Verdict | For whom and when | Caveats |
+|---|---|---|---|
+| [MengTo/Skills](https://github.com/MengTo/Skills) | ✅ ideas | a big collection of skills: design, 3D, games, video, some on work process | MIT. Take one skill per task. The process ones (`iterate-until-verified`, `audit-verify-explain-grade-5`, `score-to-target`) are worth reading even without installing |
+| [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | ✅ ideas | writing specs and documents with an agent: a reviewer without the chat's context | Apache-2.0. We took two thoughts, didn't install the skills |
+| [session-report](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report) | ✅ one script | where the tokens go: every prompt, skill, subagent | Apache-2.0, an official Anthropic plugin. Runs locally |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | ❌ plugin, ✅ idea | if your agent writes too much code | MIT. Permanent hooks. If your instructions already say "minimum code", it adds little |
+| [wifi-optimizer](https://github.com/iAmCorey/wifi-optimizer) | 📌 | weak Wi-Fi: measure first, change the router only with permission | MIT. The measuring script is for macOS and Linux; on Windows the agent measures by itself. Don't paste router passwords into the chat |
+| [unslop](https://github.com/heydamir/unslop) | ❌ for us | removing the "AI look" from an interface | CC-BY-4.0. Duplicates taste-skill and impeccable, which we already have |
+| [Sellbird](https://github.com/ethanplusai/sellbird) | ❌ for us, an idea | a cold-email agent. One thought is worth taking: one verified fact about the company and one question | AGPL. In Poland, marketing email needs consent, for companies too. Check the law in your country |
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | ❌ for us | letting an agent read Reddit, X, Instagram | MIT. For sites with a login it copies that site's session from your Chrome into its own separate browser (it stays on your computer, says the README). The authors themselves suggest a second account: the platform may restrict your main one |
+| [Gemini DemoLab](https://github.com/google-gemini/demolab) | ❌ for us | skills used to build Gemini demos | Apache-2.0. Duplicates what we have, some parts need a Gemini key |
+| [UnhobbleX](https://github.com/villevu/UnhobbleX) | 📌 narrow | old PhysX games (Metro 2033, Mafia II, Borderlands 2) on new PCs | MIT. Does nothing for new games |
+| [Kaggle](https://www.kaggle.com/docs/efficient-gpu-usage) | 📌 | free GPUs for learning and ML tasks | not for video rendering: the [rules](https://www.kaggle.com/aup) forbid anything unrelated to ML and data science |
+| Dripwriter | ❌ | types finished AI text into Google Docs bit by bit so the edit history looks human | it deceives the reader. We don't recommend it |
+
+**Learning:** [learn-anything](https://learn-anything.xyz) (topic maps), [quickref.me](https://quickref.me) (cheat sheets), [USFCA algorithm visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) (see how a database index works).
+
 ## Two ideas without a repo
 
 **Opus plans, Sonnet writes, Haiku searches.** The built-in `opusplan` uses Opus only in plan mode, and the rest runs on Sonnet. Look at `/usage` first: if you don't hit limits, quality matters more. Use a cheaper model selectively: a skill or subagent has a `model` field, and `context: fork` runs a skill in a separate thread.

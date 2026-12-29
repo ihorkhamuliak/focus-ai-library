@@ -22,10 +22,12 @@ has tried or checked. Every entry has four lines: what it is, who it's for, when
 |---|---|
 | where to start learning | [📚 Courses](#-courses) |
 | checking your app before launch | [🔒 Security](#-security) |
+| checking a bot or a form against 14 points | [Guide: 14 checks](guides/en/bot-form-checks.md) |
 | free data for a prototype | [🔌 APIs](#-apis) |
 | skills for Claude Code | [🤖 Claude Code](#-claude-code) |
 | where to find design references for a site | [🎨 Design references](#-design-references) |
 | a council of models, Opus or Fable, picking a model | [🎥 Videos](#-videos-recommended-by-fomoles): "More Theo" |
+| improving the agent without new plugins | [Guide: a few lines instead of plugins](guides/en/lines-not-plugins.md) |
 | videos on skills and AGENTS.md | [🎥 Videos](#-videos-recommended-by-fomoles) |
 | what's worth installing, what isn't, and why | [🧪 What we installed and rejected](#-what-we-installed-and-what-we-rejected) |
 | 47 tools from reels: skills, connectors, scrapers, platforms, learning | [Review of 47 tools](guides/en/tools-review.md) |
@@ -120,6 +122,8 @@ The last column shows what to take if you have a Telegram bot or n8n without log
 | 18 | Security headers | |
 | 19 | HTTPS only | ✅ |
 | 20 | Scan dependencies | ✅ |
+
+**Have a bot or a simple form?** A shorter list for those, with a prompt and a separate point on Telegram buttons: [14 checks](guides/en/bot-form-checks.md).
 
 ### "20 points" prompt for Claude Code
 From a reel by marivlms. Same as the checklist above, as one prompt for the agent:
@@ -324,6 +328,8 @@ Things Focus members built themselves or recommend from their own experience. We
 - [Day plan: Todoist + Claude Code + a widget](guides/en/day-plan-todoist.md): tasks in Todoist, context in notes, the plan on the desktop and at session start, a closed-task journal, 5 API traps.
 - [Voice → text for Claude, locally, $0](guides/en/voice-local.md): an interview trainer in Polish or English and thought dumps into the chat, faster-whisper on CPU, 5 traps.
 - [n8n 2.x: what runs is not what the editor shows](guides/en/n8n-drift.md): why a database edit may not take effect, a 1-minute SQL check and a daily script with a canary.
+- 🆕 [14 checks for a bot or a form before launch](guides/en/bot-form-checks.md): the list, a prompt, and why a check on messages doesn't protect buttons.
+- 🆕 [A few lines instead of plugins](guides/en/lines-not-plugins.md): what we took from 4 posts and 19 reels without installing anything; ready-made lines for your own skill.
 
 ### ai-job-matcher
 [ihorkhamuliak/ai-job-matcher](https://github.com/ihorkhamuliak/ai-job-matcher)
